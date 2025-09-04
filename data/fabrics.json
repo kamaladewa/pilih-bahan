@@ -1,0 +1,682 @@
+[
+  {
+    "name": "Katun Combed 30s",
+    "aliases": [
+      "Katun",
+      "Cotton"
+    ],
+    "category": "natural",
+    "traits": {
+      "comfort": 5,
+      "warmth": 1,
+      "absorbency": 5,
+      "elasticity": 1,
+      "drape": 3,
+      "durability": 3
+    },
+    "use": [
+      "Kaos",
+      "Kemeja",
+      "Seragam"
+    ],
+    "climate": [
+      "tropis",
+      "lembap",
+      "kering"
+    ],
+    "care": [
+      "mudah dicuci"
+    ],
+    "price_per_m": 70000,
+    "note": "Adem, menyerap keringat, cocok untuk daily wear."
+  },
+  {
+    "name": "Oxford Cotton",
+    "aliases": [
+      "Oxford"
+    ],
+    "category": "natural",
+    "traits": {
+      "comfort": 4,
+      "warmth": 1,
+      "absorbency": 4,
+      "elasticity": 1,
+      "drape": 2,
+      "durability": 4
+    },
+    "use": [
+      "Kemeja",
+      "Blazer/ Jas"
+    ],
+    "climate": [
+      "tropis",
+      "sedang"
+    ],
+    "care": [
+      "mudah dicuci"
+    ],
+    "price_per_m": 120000,
+    "note": "Struktur rapi untuk kemeja."
+  },
+  {
+    "name": "Linen",
+    "aliases": [
+      "Linen"
+    ],
+    "category": "natural",
+    "traits": {
+      "comfort": 5,
+      "warmth": 1,
+      "absorbency": 5,
+      "elasticity": 0,
+      "drape": 2,
+      "durability": 3
+    },
+    "use": [
+      "Kemeja",
+      "Blouse",
+      "Gaun/ Dress"
+    ],
+    "climate": [
+      "tropis",
+      "lembap"
+    ],
+    "care": [
+      "mudah dicuci",
+      "mudah kusut"
+    ],
+    "price_per_m": 180000,
+    "note": "Sangat adem untuk tropis; mudah kusut."
+  },
+  {
+    "name": "Rayon/ Viscose",
+    "aliases": [
+      "Rayon",
+      "Viscose"
+    ],
+    "category": "regenerated",
+    "traits": {
+      "comfort": 5,
+      "warmth": 1,
+      "absorbency": 4,
+      "elasticity": 1,
+      "drape": 5,
+      "durability": 2
+    },
+    "use": [
+      "Blouse",
+      "Gaun/ Dress",
+      "Rok"
+    ],
+    "climate": [
+      "tropis",
+      "sedang"
+    ],
+    "care": [
+      "delicate"
+    ],
+    "price_per_m": 90000,
+    "note": "Drape bagus, sejuk; perawatan lembut."
+  },
+  {
+    "name": "Tencel (Lyocell)",
+    "aliases": [
+      "Tencel",
+      "Lyocell"
+    ],
+    "category": "regenerated",
+    "traits": {
+      "comfort": 5,
+      "warmth": 1,
+      "absorbency": 5,
+      "elasticity": 1,
+      "drape": 5,
+      "durability": 3
+    },
+    "use": [
+      "Kemeja",
+      "Blouse",
+      "Gaun/ Dress"
+    ],
+    "climate": [
+      "tropis",
+      "sedang"
+    ],
+    "care": [
+      "delicate"
+    ],
+    "price_per_m": 220000,
+    "note": "Lembut, ramah kulit, tampak mewah."
+  },
+  {
+    "name": "Modal",
+    "aliases": [
+      "Modal"
+    ],
+    "category": "regenerated",
+    "traits": {
+      "comfort": 5,
+      "warmth": 1,
+      "absorbency": 4,
+      "elasticity": 2,
+      "drape": 4,
+      "durability": 3
+    },
+    "use": [
+      "Kaos",
+      "Blouse"
+    ],
+    "climate": [
+      "tropis",
+      "sedang"
+    ],
+    "care": [
+      "delicate"
+    ],
+    "price_per_m": 140000,
+    "note": "Nyaman, elastis ringan."
+  },
+  {
+    "name": "Polyester",
+    "aliases": [
+      "Polyester"
+    ],
+    "category": "synthetic",
+    "traits": {
+      "comfort": 3,
+      "warmth": 2,
+      "absorbency": 1,
+      "elasticity": 2,
+      "drape": 3,
+      "durability": 5
+    },
+    "use": [
+      "Olahraga/ Athleisure",
+      "Seragam"
+    ],
+    "climate": [
+      "kering",
+      "tropis"
+    ],
+    "care": [
+      "tahan lama",
+      "tidak mudah kusut"
+    ],
+    "price_per_m": 50000,
+    "note": "Awet, cepat kering, tidak mudah kusut."
+  },
+  {
+    "name": "Jersey (Blend)",
+    "aliases": [
+      "Jersey"
+    ],
+    "category": "blend",
+    "traits": {
+      "comfort": 4,
+      "warmth": 1,
+      "absorbency": 3,
+      "elasticity": 4,
+      "drape": 4,
+      "durability": 3
+    },
+    "use": [
+      "Kaos",
+      "Olahraga/ Athleisure"
+    ],
+    "climate": [
+      "tropis",
+      "sedang"
+    ],
+    "care": [
+      "mudah dicuci"
+    ],
+    "price_per_m": 90000,
+    "note": "Stretch, nyaman."
+  },
+  {
+    "name": "Denim",
+    "aliases": [
+      "Denim"
+    ],
+    "category": "cotton twill",
+    "traits": {
+      "comfort": 3,
+      "warmth": 2,
+      "absorbency": 2,
+      "elasticity": 1,
+      "drape": 2,
+      "durability": 5
+    },
+    "use": [
+      "Celana",
+      "Jaket Fashion"
+    ],
+    "climate": [
+      "sedang",
+      "kering"
+    ],
+    "care": [
+      "tahan lama"
+    ],
+    "price_per_m": 150000,
+    "note": "Tahan lama, kokoh."
+  },
+  {
+    "name": "Corduroy",
+    "aliases": [
+      "Corduroy"
+    ],
+    "category": "pile",
+    "traits": {
+      "comfort": 3,
+      "warmth": 4,
+      "absorbency": 2,
+      "elasticity": 1,
+      "drape": 2,
+      "durability": 4
+    },
+    "use": [
+      "Celana",
+      "Jaket Fashion"
+    ],
+    "climate": [
+      "dingin",
+      "sedang"
+    ],
+    "care": [
+      "normal"
+    ],
+    "price_per_m": 160000,
+    "note": "Hangat, tekstur khas."
+  },
+  {
+    "name": "Suede (Genuine)",
+    "aliases": [
+      "Suede"
+    ],
+    "category": "leather",
+    "traits": {
+      "comfort": 4,
+      "warmth": 3,
+      "absorbency": 1,
+      "elasticity": 0,
+      "drape": 3,
+      "durability": 5
+    },
+    "use": [
+      "Jaket Fashion",
+      "Aksesoris"
+    ],
+    "climate": [
+      "dingin",
+      "sedang"
+    ],
+    "care": [
+      "delicate"
+    ],
+    "price_per_m": 450000,
+    "note": "Mewah, perlu perawatan."
+  },
+  {
+    "name": "Microsuede",
+    "aliases": [
+      "Microsuede",
+      "Synthetic Suede"
+    ],
+    "category": "synthetic",
+    "traits": {
+      "comfort": 4,
+      "warmth": 3,
+      "absorbency": 1,
+      "elasticity": 1,
+      "drape": 3,
+      "durability": 3
+    },
+    "use": [
+      "Jaket Fashion",
+      "Rok"
+    ],
+    "climate": [
+      "dingin",
+      "sedang"
+    ],
+    "care": [
+      "normal"
+    ],
+    "price_per_m": 130000,
+    "note": "Alternatif suede, lebih mudah dirawat."
+  },
+  {
+    "name": "Velvet",
+    "aliases": [
+      "Velvet"
+    ],
+    "category": "pile",
+    "traits": {
+      "comfort": 4,
+      "warmth": 3,
+      "absorbency": 1,
+      "elasticity": 1,
+      "drape": 4,
+      "durability": 3
+    },
+    "use": [
+      "Gaun/ Dress",
+      "Blazer/ Jas"
+    ],
+    "climate": [
+      "dingin",
+      "sedang"
+    ],
+    "care": [
+      "delicate"
+    ],
+    "price_per_m": 220000,
+    "note": "Mewah untuk acara."
+  },
+  {
+    "name": "Satin",
+    "aliases": [
+      "Satin"
+    ],
+    "category": "weave",
+    "traits": {
+      "comfort": 4,
+      "warmth": 1,
+      "absorbency": 1,
+      "elasticity": 1,
+      "drape": 5,
+      "durability": 3
+    },
+    "use": [
+      "Gaun/ Dress",
+      "Blouse"
+    ],
+    "climate": [
+      "sedang",
+      "tropis"
+    ],
+    "care": [
+      "delicate"
+    ],
+    "price_per_m": 180000,
+    "note": "Elegan & berkilau."
+  },
+  {
+    "name": "Chiffon",
+    "aliases": [
+      "Chiffon"
+    ],
+    "category": "sheer",
+    "traits": {
+      "comfort": 4,
+      "warmth": 0,
+      "absorbency": 2,
+      "elasticity": 1,
+      "drape": 5,
+      "durability": 2
+    },
+    "use": [
+      "Gaun/ Dress",
+      "Blouse"
+    ],
+    "climate": [
+      "tropis",
+      "sedang"
+    ],
+    "care": [
+      "delicate"
+    ],
+    "price_per_m": 90000,
+    "note": "Ringan dan jatuh."
+  },
+  {
+    "name": "Wool",
+    "aliases": [
+      "Wool"
+    ],
+    "category": "animal",
+    "traits": {
+      "comfort": 3,
+      "warmth": 5,
+      "absorbency": 2,
+      "elasticity": 1,
+      "drape": 3,
+      "durability": 5
+    },
+    "use": [
+      "Hoodie/ Sweater",
+      "Blazer/ Jas"
+    ],
+    "climate": [
+      "dingin"
+    ],
+    "care": [
+      "delicate"
+    ],
+    "price_per_m": 300000,
+    "note": "Sangat hangat untuk cuaca dingin."
+  },
+  {
+    "name": "Fleece",
+    "aliases": [
+      "Fleece"
+    ],
+    "category": "synthetic pile",
+    "traits": {
+      "comfort": 4,
+      "warmth": 4,
+      "absorbency": 1,
+      "elasticity": 1,
+      "drape": 2,
+      "durability": 3
+    },
+    "use": [
+      "Hoodie/ Sweater",
+      "Jaket Outdoor"
+    ],
+    "climate": [
+      "dingin"
+    ],
+    "care": [
+      "easy"
+    ],
+    "price_per_m": 120000,
+    "note": "Hangat dan ringan."
+  },
+  {
+    "name": "Nylon Ripstop",
+    "aliases": [
+      "Nylon Ripstop"
+    ],
+    "category": "synthetic",
+    "traits": {
+      "comfort": 3,
+      "warmth": 2,
+      "absorbency": 1,
+      "elasticity": 1,
+      "drape": 2,
+      "durability": 5
+    },
+    "use": [
+      "Jaket Outdoor"
+    ],
+    "climate": [
+      "lembap",
+      "kering"
+    ],
+    "care": [
+      "easy"
+    ],
+    "price_per_m": 140000,
+    "note": "Tahan robek, sering dilapisi tahan air."
+  },
+  {
+    "name": "Softshell",
+    "aliases": [
+      "Softshell"
+    ],
+    "category": "technical",
+    "traits": {
+      "comfort": 3,
+      "warmth": 3,
+      "absorbency": 1,
+      "elasticity": 2,
+      "drape": 2,
+      "durability": 4
+    },
+    "use": [
+      "Jaket Outdoor"
+    ],
+    "climate": [
+      "lembap",
+      "dingin"
+    ],
+    "care": [
+      "easy"
+    ],
+    "price_per_m": 220000,
+    "note": "Angin & splash resistant."
+  },
+  {
+    "name": "Gabardine",
+    "aliases": [
+      "Gabardine"
+    ],
+    "category": "twill",
+    "traits": {
+      "comfort": 3,
+      "warmth": 2,
+      "absorbency": 2,
+      "elasticity": 1,
+      "drape": 3,
+      "durability": 4
+    },
+    "use": [
+      "Blazer/ Jas",
+      "Celana"
+    ],
+    "climate": [
+      "sedang",
+      "dingin"
+    ],
+    "care": [
+      "normal"
+    ],
+    "price_per_m": 200000,
+    "note": "Rapi untuk tailoring."
+  },
+  {
+    "name": "Poplin",
+    "aliases": [
+      "Poplin"
+    ],
+    "category": "weave",
+    "traits": {
+      "comfort": 3,
+      "warmth": 1,
+      "absorbency": 3,
+      "elasticity": 0,
+      "drape": 2,
+      "durability": 3
+    },
+    "use": [
+      "Kemeja",
+      "Seragam"
+    ],
+    "climate": [
+      "tropis",
+      "sedang"
+    ],
+    "care": [
+      "easy"
+    ],
+    "price_per_m": 80000,
+    "note": "Ringan dan rapi."
+  },
+  {
+    "name": "Chambray",
+    "aliases": [
+      "Chambray"
+    ],
+    "category": "weave",
+    "traits": {
+      "comfort": 4,
+      "warmth": 1,
+      "absorbency": 3,
+      "elasticity": 0,
+      "drape": 3,
+      "durability": 3
+    },
+    "use": [
+      "Kemeja",
+      "Blouse"
+    ],
+    "climate": [
+      "tropis",
+      "sedang"
+    ],
+    "care": [
+      "easy"
+    ],
+    "price_per_m": 110000,
+    "note": "Casual look, mirip denim ringan."
+  },
+  {
+    "name": "Canvas",
+    "aliases": [
+      "Canvas"
+    ],
+    "category": "heavy",
+    "traits": {
+      "comfort": 2,
+      "warmth": 2,
+      "absorbency": 1,
+      "elasticity": 0,
+      "drape": 1,
+      "durability": 5
+    },
+    "use": [
+      "Outer",
+      "Tas"
+    ],
+    "climate": [
+      "kering",
+      "sedang"
+    ],
+    "care": [
+      "normal"
+    ],
+    "price_per_m": 90000,
+    "note": "Kuat dan utilitarian."
+  },
+  {
+    "name": "Neoprene (Scuba)",
+    "aliases": [
+      "Neoprene",
+      "Scuba"
+    ],
+    "category": "foam",
+    "traits": {
+      "comfort": 3,
+      "warmth": 3,
+      "absorbency": 0,
+      "elasticity": 2,
+      "drape": 1,
+      "durability": 4
+    },
+    "use": [
+      "Jaket Fashion",
+      "Swimwear"
+    ],
+    "climate": [
+      "kering",
+      "dingin"
+    ],
+    "care": [
+      "normal"
+    ],
+    "price_per_m": 260000,
+    "note": "Memberi struktur, tahan air."
+  }
+]
